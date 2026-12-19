@@ -12,7 +12,7 @@ jobs:
 # 1st Job (Give Indentation)
   sayhello:
 # Create an ephermal container with ubuntu running
-   runs-on: ubuntu-latest
+  runs-on: ubuntu-latest
 #The ephermal container will have steps to execute, hence name those steps and use run: run has the command.
   steps:
     - name: say hello to everyone

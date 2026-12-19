@@ -4,6 +4,7 @@ name: hello
 # On tells when workflow should run.(Give Indentation by tab)
 on: 
  workflow_dispatch: 
+
 # Job tells what the workflow should do.there can be one or more then one job, hence we write jobs.
 # Jobs is an object so needs indentation. 
 jobs:
@@ -11,7 +12,7 @@ jobs:
   sayhello:
 # Create an ephermal container with ubuntu running
    runs-on: ubuntu-latest
-# The ephermal container will have steps to execute, hence name those steps and use run: run has the command.
- steps:
-  - name: say hello to everyone
-    run: echo "Hello Dosto"
+#The ephermal container will have steps to execute, hence name those steps and use run: run has the command.
+  steps:
+    - name: say hello to everyone
+     run: echo "Hello Dosto"

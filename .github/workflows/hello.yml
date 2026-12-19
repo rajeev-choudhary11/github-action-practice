@@ -1,12 +1,13 @@
-#workflow - No Indentation is required for naming the workflow.
+# Workflow - No Indentation is required for naming the workflow.
 # Workflow should have name.
-name: hello
+name: Hello
 # On tells when workflow should run.(Give Indentation by tab)
-on: 
+on:
  workflow_dispatch: 
 
 # Job tells what the workflow should do.there can be one or more then one job, hence we write jobs.
 # Jobs is an object so needs indentation. 
+
 jobs:
 # 1st Job (Give Indentation)
   sayhello:

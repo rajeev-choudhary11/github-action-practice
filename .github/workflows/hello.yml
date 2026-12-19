@@ -15,6 +15,3 @@ jobs:
  steps:
   - name: say hello to everyone
     run: echo "Hello Dosto"
-    
-#actions
-# Should be inside the steps

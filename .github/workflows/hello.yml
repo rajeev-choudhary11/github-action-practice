@@ -1,19 +1,17 @@
-# Workflow - No Indentation is required for naming the workflow.
-# Workflow should have name.
+# Workflow name
 name: Hello
-# On tells when workflow should run.(Give Indentation by tab)
+
+# Trigger the workflow manually
 on:
- workflow_dispatch: 
+  workflow_dispatch:
 
-# Job tells what the workflow should do.there can be one or more then one job, hence we write jobs.
-# Jobs is an object so needs indentation. 
-
+# Jobs to execute
 jobs:
-# 1st Job (Give Indentation)
   sayhello:
-# Create an ephermal container with ubuntu running
-  runs-on: ubuntu-latest
-#The ephermal container will have steps to execute, hence name those steps and use run: run has the command.
-  steps:
-    - name: say hello to everyone
-     run: echo "Hello Dosto"
+    # Create an Ubuntu runner
+    runs-on: ubuntu-latest
+
+    # Steps to execute
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"

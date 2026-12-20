@@ -1,5 +1,5 @@
 # Python program to swap two variables by Rajeev
-
+# This Example taken from Programiz
 x = 5
 y = 10
 
